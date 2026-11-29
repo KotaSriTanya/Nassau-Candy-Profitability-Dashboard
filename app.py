@@ -11,8 +11,8 @@ st.title("🍫 Nassau Candy Profitability Dashboard")
 st.write("Product Line Profitability & Margin Performance Analysis")
 
 # 1. Load dataset
-df = pd.read_csv(
-    r"C:\Users\SRITA\Downloads\Nassau Candy Distributor.csv"
+
+df = pd.read_csv("Nassau Candy Distributor.csv")
 )
 
 # 2. Sidebar filters
