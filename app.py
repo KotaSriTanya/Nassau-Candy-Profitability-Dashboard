@@ -13,7 +13,7 @@ st.write("Product Line Profitability & Margin Performance Analysis")
 # 1. Load dataset
 
 df = pd.read_csv("Nassau Candy Distributor.csv")
-)
+
 
 # 2. Sidebar filters
 st.sidebar.header("Dashboard Filters")
