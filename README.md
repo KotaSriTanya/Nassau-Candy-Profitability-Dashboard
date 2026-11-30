@@ -1,47 +1,122 @@
-# Nassau Candy Profitability Dashboard
+# 🍫 Nassau Candy Profitability Dashboard
 
-## Project Overview
-The Nassau Candy Profitability Dashboard is an interactive data analytics project developed using Python and Streamlit.
+## 1. Project Overview
 
-It analyzes sales performance, product profitability, costs and gross profit margins using the Nassau Candy Distributor dataset.
+The **Nassau Candy Profitability Dashboard** is an interactive data analytics project developed using Python and Streamlit.
 
-## Objectives
+The project analyzes sales performance, product costs, gross profits, and profit margins using the Nassau Candy Distributor dataset.
+
+The dashboard helps users understand product performance, compare business divisions, and identify products with low profitability.
+
+## 2. Problem Statement
+
+Businesses need to understand which products generate higher profits and which products have lower profit margins.
+
+Analyzing large datasets manually can be time-consuming. This project provides an interactive dashboard to simplify profitability analysis and support better business decisions.
+
+## 3. Project Objectives
+
 - Analyze total sales and gross profit.
-- Calculate gross profit margins.
-- Identify the most profitable products.
-- Compare profitability across divisions.
-- Identify low-margin and high-risk products.
+- Calculate total costs and gross profit margins.
+- Identify the top-performing products.
+- Compare profitability across different divisions.
+- Analyze sales and gross profit relationships.
+- Identify low-margin products.
+- Generate downloadable analysis reports.
 
-## Technologies Used
+## 4. Technologies Used
+
 - Python
 - Pandas
 - Streamlit
 - Plotly
 - CSV Dataset
 
-## Dashboard Features
-- Total Sales KPI
-- Gross Profit KPI
-- Total Cost KPI
-- Gross Margin KPI
-- Top 10 Products by Gross Profit
-- Division-wise Gross Profit
-- Division-wise Gross Margin
-- Interactive Division and Region filters
-- Downloadable CSV reports
+## 5. Dataset Description
 
-## How to Run the Project
+**Dataset:** Nassau Candy Distributor.csv
 
-1. Clone or download this repository.
-2. Install the required libraries:
+The dataset contains information related to candy products, sales, costs, units sold, divisions, and regions.
 
-   `pip install -r requirements.txt`
+It is used to perform product-level and division-level profitability analysis.
 
-3. Run the application:
+## 6. Dashboard Features
 
-   `streamlit run app.py`
+1. **KPI Analysis:** Displays Total Sales, Gross Profit, Total Cost, and Gross Margin.
+2. **Interactive Filters:** Filter dashboard results by division and region.
+3. **Top 10 Products by Gross Profit:** Identifies products generating the highest gross profit.
+4. **Top 10 Products by Gross Margin:** Compares product profit margins.
+5. **Division-wise Gross Profit:** Compares profits across business divisions.
+6. **Division-wise Gross Margin:** Analyzes profitability percentages.
+7. **Sales vs Gross Profit Analysis:** Visualizes the relationship between sales and profit.
+8. **Low-Margin Product Analysis:** Identifies products with lower profitability.
+9. **Download Reports:** Allows users to download product and division profitability reports in CSV format.
 
-4. Open the local URL displayed in the terminal.
+## 7. Methodology
 
-## Conclusion
-This project provides insights into product profitability and business performance through interactive data visualization and analysis.
+1. Import the dataset using Pandas.
+2. Clean and prepare the data.
+3. Calculate sales, costs, and gross profit.
+4. Calculate gross profit margins.
+5. Group data by product and division.
+6. Perform profitability analysis.
+7. Create interactive visualizations using Streamlit.
+8. Generate downloadable CSV reports.
+
+## 8. Key Results
+
+The dashboard provides:
+
+- Total sales and gross profit analysis.
+- Product-level profitability comparisons.
+- Division-wise profit and margin comparisons.
+- Identification of low-margin products.
+- Interactive business performance insights.
+
+## 9. How to Run the Project
+
+### Step 1: Clone the repository
+
+```bash
+git clone https://github.com/KotaSriTanya/Nassau-Candy-Profitability-Dashboard.git
+```
+
+### Step 2: Open the project folder
+
+```bash
+cd Nassau-Candy-Profitability-Dashboard
+```
+
+### Step 3: Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 4: Run the application
+
+```bash
+streamlit run app.py
+```
+
+### Step 5: Open the local URL
+
+Open the URL displayed in your terminal to access the dashboard.
+
+## 10. Live Dashboard
+
+**Streamlit Application:**
+
+https://ncwozjxsxdbgxb8vbnmmzk.streamlit.app/
+
+## 11. GitHub Repository
+
+https://github.com/KotaSriTanya/Nassau-Candy-Profitability-Dashboard
+
+## 12. Conclusion
+
+The Nassau Candy Profitability Dashboard provides an effective way to analyze product profitability and business performance.
+
+By using Python, Pandas, and Streamlit, the project transforms raw sales data into meaningful insights through interactive charts, filters, and downloadable reports.
+
+This project demonstrates the practical application of data analytics and visualization in business decision-making.
