@@ -120,3 +120,18 @@ The Nassau Candy Profitability Dashboard provides an effective way to analyze pr
 By using Python, Pandas, and Streamlit, the project transforms raw sales data into meaningful insights through interactive charts, filters, and downloadable reports.
 
 This project demonstrates the practical application of data analytics and visualization in business decision-making.
+
+## 13. Project Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](01_Dashboard_Overview.png)
+
+### Division-wise Analysis
+![Division Analysis](02_Division_Wise_Analysis.png)
+
+### Sales vs Gross Profit Analysis
+![Sales vs Gross Profit](03_Sales_vs_Gross_Profit_Analysis.png)
+
+### Lowest 10 Gross Margin Products
+![Product Analysis](04_Lowest_10_Gross_Margin_Products.png)
+
